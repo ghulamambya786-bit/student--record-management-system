@@ -1,0 +1,6 @@
+K25SW021,rubana ,muneer,gilal,khairpur,3.5
+,,,,,
+k25sw043,ghulam ambya,M. Idrees,soomro,khairpur,3.5
+,,,,,
+k25sw043,ghulam ambya,m idrees ,soomro,khairpur,3.5
+k25sw043,ghulam ambya,m idrees ,soomro,khairpur,3.5
